@@ -2,7 +2,7 @@
 
 Filecheck server SDK for PHP 8.1+ — jobs, uploads, webhooks, and the server-side job verification
 your fulfillment path must run before trusting a browser-submitted job id. Mirrors
-[`@filecheck/node`](https://github.com/filecheck/filecheck-integrations/tree/main/packages/node)
+[`filecheck`](https://github.com/filecheck/filecheck-integrations/tree/main/packages/node)
 method-for-method.
 
 HTTP via any PSR-18 client (auto-discovered with `php-http/discovery`, or injected), with a
@@ -143,7 +143,7 @@ composer phpstan    # level 8
 ```
 
 Test fixtures in `fixtures/` are a synced copy of the shared fixtures in the
-`filecheck-integrations` monorepo, so this SDK and `@filecheck/node` assert against identical
+`filecheck-integrations` monorepo, so this SDK and `filecheck` assert against identical
 payloads.
 
 ## License
