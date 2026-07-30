@@ -1,0 +1,8 @@
+parameters:
+    level: 8
+    paths:
+        - src
+    ignoreErrors:
+        # php-http/discovery is an optional (suggested) dependency; usage is
+        # guarded by class_exists() checks.
+        - '#unknown class Http\\Discovery\\#'
