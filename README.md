@@ -2,7 +2,7 @@
 
 Filecheck server SDK for PHP 8.1+ — jobs, uploads, webhooks, and the server-side job verification
 your fulfillment path must run before trusting a browser-submitted job id. Mirrors
-[`filecheck`](https://github.com/filecheck/filecheck-integrations/tree/main/packages/node)
+[`filecheck-node`](https://github.com/PrintApp/filecheck-integrations/tree/main/packages/node)
 method-for-method.
 
 HTTP via any PSR-18 client (auto-discovered with `php-http/discovery`, or injected), with a
